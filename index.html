@@ -1,0 +1,362 @@
+<!DOCTYPE html>  
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download GoodDoctor App</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <style>
+        :root {
+            --primary: #3b5998;
+            --secondary: #2ecc71;
+            --light: #ffffff;
+            --dark: #2c2c2c;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section with Background Image */
+        header {
+            position: relative;
+            background: 
+                linear-gradient(135deg, rgba(59, 89, 152, 0.9), rgba(46, 204, 113, 0.9)),
+                url("images/hero.jpg") center/cover no-repeat;
+            color: white;
+            min-height: 70vh;
+            text-align: center;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation: fadeInHero 2s ease-in-out forwards;
+        }
+
+        @keyframes fadeInHero {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 1rem;
+            animation: fadeIn 2.5s ease-in-out forwards;
+        }
+
+        .logo {
+            height: 160px;
+            width: auto;
+            margin-right: 15px;
+            border-radius: 15px;
+            background-color: white;
+            padding: 10px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            animation: fadeIn 3s ease-in-out forwards;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            animation: fadeIn 3.5s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .direct-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            animation: fadeIn 4s ease-in-out forwards;
+        }
+
+        .store-btn {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            color: var(--primary);
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .store-btn:hover {
+            background-color: var(--secondary);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .store-icon {
+            height: 40px;
+            width: auto;
+            align-items: center;
+        }
+
+        .apps-section {
+            padding: 4rem 0;
+        }
+
+        .apps-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 3rem;
+        }
+
+        .app-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            padding: 2rem;
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            animation: fadeIn 2s ease-in-out forwards;
+        }
+
+        .app-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .app-icon {
+            height: 80px;
+            width: auto;
+            margin-bottom: 1.5rem;
+            background-color: var(--primary);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .app-title {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .app-description {
+            margin-bottom: 2rem;
+            color: #555;
+        }
+
+        .qr-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .qr-container {
+            text-align: center;
+        }
+
+        .qr-code {
+            width: 150px;
+            height: 150px;
+            margin-bottom: 0.5rem;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 10px;
+            background: white;
+        }
+
+        .store-name {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            background: var(--primary);
+            color: var(--light);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 768px) {
+            header {
+                min-height: 60vh;
+                background-position: top center;
+            }
+
+            .apps-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .app-card {
+                width: 90%;
+            }
+
+            /* Hide QR codes on mobile */
+            .qr-section {
+                display: none;
+            }
+
+            /* Center buttons on mobile */
+            .direct-links {
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: center;
+            }
+
+            .direct-links .store-btn {
+                width: 180px;
+                justify-content: center;
+                padding: 1rem 1.5rem;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+                border-radius: 12px;
+                margin-bottom: 10px;
+            }
+
+            /* Make headings more attractive on mobile */
+            h2.app-title {
+                font-size: 2rem;
+                font-weight: 700;
+                text-align: center;
+                background: linear-gradient(90deg, #3b5998, #2ecc71);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="GoodDoctor Logo" class="logo">
+            </div>
+            <p class="tagline">Connecting patients and doctors for better healthcare</p>
+        </div>
+    </header>
+
+    <!-- Apps Section -->
+    <section class="apps-section">
+        <div class="container">
+            <div class="apps-container">
+
+                <!-- Patient App Card -->
+                <div class="app-card">
+                    <div class="app-icon">Patient</div>
+                    <h2 class="app-title">GoodDoctor Patient App</h2>
+                    <p class="app-description">
+                        Book appointments, consult with doctors, manage your health records, and access healthcare services from the comfort of your home.
+                    </p>
+
+                    <div class="qr-section">
+                        <div class="qr-container">
+                            <div class="store-name"></div>
+                            <div class="qr-code">
+                                <img src="images/pat_ios.png" alt="Apple QR Code" width="130" height="130">
+                            </div>
+                            <div>Scan for iOS</div>
+                        </div>
+
+                        <div class="qr-container">
+                            <div class="store-name"></div>
+                            <div class="qr-code">
+                                <img src="images/pat_android.png" alt="Google QR Code" width="130" height="130">
+                            </div>
+                            <div>Scan for Android</div>
+                        </div>
+                    </div>
+
+                    <div class="direct-links">
+                        <a href="https://apps.apple.com/tz/app/good-doctor-patients-app/id6746669229" class="store-btn" target="_blank">
+                            <img src="images/apple.png" alt="App Store" class="store-icon">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=tz.co.gooddoctor" class="store-btn" target="_blank">
+                            <img src="images/playstore.png" alt="Play Store" class="store-icon">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Doctor App Card -->
+                <div class="app-card">
+                    <div class="app-icon" style="background-color: var(--secondary); color: white;">Doctor</div>
+                    <h2 class="app-title">GoodDoctor Doctor App</h2>
+                    <p class="app-description">
+                        Manage your practice, consult with patients, access medical resources, and provide healthcare services efficiently.
+                    </p>
+
+                    <div class="qr-section">
+                        <div class="qr-container">
+                            <div class="store-name"></div>
+                            <div class="qr-code">
+                                <img src="images/doc_pat.png" alt="Apple QR Code" width="130" height="130">
+                            </div>
+                            <div>Scan for iOS</div>
+                        </div>
+
+                        <div class="qr-container">
+                            <div class="store-name"></div>
+                            <div class="qr-code">
+                                <img src="images/doc_android.png" alt="Google QR Code" width="130" height="130">
+                            </div>
+                            <div>Scan for Android</div>
+                        </div>
+                    </div>
+
+                    <div class="direct-links">
+                        <a href="https://apps.apple.com/us/app/good-doctor-doctors-app/id6744918991" class="store-btn" target="_blank">
+                            <img src="images/apple.png" alt="App Store" class="store-icon">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=tz.co.gooddoctor_doc" class="store-btn" target="_blank">
+                            <img src="images/playstore.png" alt="Play Store" class="store-icon">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 GoodDoctor. All rights reserved.</p>
+            <p>Connecting patients and doctors for better healthcare outcomes.</p>
+        </div>
+    </footer>
+</body>
+</html>
